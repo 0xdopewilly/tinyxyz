@@ -565,7 +565,7 @@ export class TinyClient {
     throw lastError;
   }
 
-  /** Your wallet tree (or a sub-wallet's, which lists your address as parent and no children). */
+  /** Your wallet tree. For a sub-wallet: no children, and your custody wallet as its parent. */
   subWallets(options: { account?: string } = {}): Promise<SubWalletsPage> {
     this.#requireCreds();
     return this.#get("account", this.#accountPath(options.account, "/sub-wallets"), true);

@@ -1,6 +1,6 @@
 {
   "name": "tinyxyz-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial MCP server for the Tiny exchange API (tiny.xyz), built on the tinyxyz SDK",
   "license": "MIT",
   "author": "0xdopewilly",
@@ -23,7 +23,7 @@
   "engines": { "node": ">=22.18" },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
-    "tinyxyz": "0.1.0",
+    "tinyxyz": "0.1.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

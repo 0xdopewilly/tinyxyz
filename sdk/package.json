@@ -1,6 +1,6 @@
 {
   "name": "tinyxyz",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial TypeScript SDK for the Tiny exchange API (tiny.xyz prediction markets on Monad)",
   "license": "MIT",
   "author": "0xdopewilly",
