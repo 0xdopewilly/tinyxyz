@@ -23,8 +23,8 @@ npx -y tinyxyz-mcp       # the MCP server
   Orders and cancels have only been tested offline, against the example
   signatures and request bodies in Tiny's docs. No live order has been placed
   with this version, so start with the smallest one you can.
-- Keep your signer key on a machine you control. Everything except placing and
-  cancelling works without it.
+- Keep your signer key on a machine you control. Everything except placing,
+  cancelling and setting the heartbeat window works without it.
 
 ## Work on it
 
