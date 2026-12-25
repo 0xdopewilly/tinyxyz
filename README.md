@@ -20,9 +20,10 @@ npx -y tinyxyz-mcp       # the MCP server
 
 - Real orders use real money, and Tiny's API is still changing.
 - Reads, live streams and request signing have been run against the live API.
-  Orders and cancels have only been tested offline, against the example
-  signatures and request bodies in Tiny's docs. No live order has been placed
-  with this version, so start with the smallest one you can.
+  So has one small post-only order, placed and cancelled without filling.
+  Fills, the other order kinds, batches and the heartbeat have only been tested
+  offline, against the examples in Tiny's docs, so start with the smallest order
+  you can.
 - Keep your signer key on a machine you control. Everything except placing,
   cancelling and setting the heartbeat window works without it.
 

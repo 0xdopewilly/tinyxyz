@@ -9,8 +9,10 @@ It lets any MCP client read markets, order books and your account, watch the
 sub-wallets your Tiny agents trade from, and, only if you turn it on, place and
 cancel small orders.
 
-**Status.** The read tools have been run against the live API. The write tools
-have only been tested offline: no live order has been placed with this version.
+**Status.** The read tools have been run against the live API. So have
+`place_order` and `cancel_order`, once: one small post-only order, placed and
+cancelled without filling. The other order kinds, `cancel_market` and
+`cancel_all` have only been tested offline.
 
 ## Setup
 
