@@ -1,0 +1,31 @@
+{
+  "name": "tinyxyz",
+  "version": "0.1.0",
+  "description": "Unofficial TypeScript SDK for the Tiny exchange API (tiny.xyz prediction markets on Monad)",
+  "license": "MIT",
+  "author": "0xdopewilly",
+  "repository": { "type": "git", "url": "git+https://github.com/0xdopewilly/tinyxyz.git", "directory": "sdk" },
+  "homepage": "https://github.com/0xdopewilly/tinyxyz/tree/main/sdk#readme",
+  "bugs": { "url": "https://github.com/0xdopewilly/tinyxyz/issues" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test --test-reporter=spec 'test/**/*.test.ts'"
+  },
+  "keywords": ["tiny", "prediction-markets", "monad", "eip712", "sdk", "unofficial"],
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "viem": "^2.58.15"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

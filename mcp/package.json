@@ -1,0 +1,33 @@
+{
+  "name": "tinyxyz-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server for the Tiny exchange API (tiny.xyz), built on the tinyxyz SDK",
+  "license": "MIT",
+  "author": "0xdopewilly",
+  "repository": { "type": "git", "url": "git+https://github.com/0xdopewilly/tinyxyz.git", "directory": "mcp" },
+  "homepage": "https://github.com/0xdopewilly/tinyxyz/tree/main/mcp#readme",
+  "bugs": { "url": "https://github.com/0xdopewilly/tinyxyz/issues" },
+  "mcpName": "io.github.0xdopewilly/tinyxyz-mcp",
+  "type": "module",
+  "bin": { "tinyxyz-mcp": "./dist/index.js" },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test --test-reporter=spec 'test/**/*.test.ts'",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["tiny", "mcp", "prediction-markets", "monad", "unofficial"],
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "tinyxyz": "0.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

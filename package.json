@@ -1,0 +1,19 @@
+{
+  "name": "tinyxyz-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "sdk",
+    "mcp"
+  ],
+  "scripts": {
+    "build": "npm run build -w sdk && npm run build -w mcp",
+    "pretest": "npm run build -w sdk",
+    "test": "npm test -w sdk && npm test -w mcp",
+    "typecheck": "npm run build -w sdk && npm run typecheck -w sdk && npm run typecheck -w mcp",
+    "smoke": "node scripts/smoke.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
